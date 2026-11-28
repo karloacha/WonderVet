@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "wonder-display",
+  "hardware": "board-a-rev1",
+  "version": "0.3.1-board-a-ota",
+  "build": 2,
+  "url": "https://raw.githubusercontent.com/karloacha/WonderVet/main/WonderDisplay/firmware.bin",
+  "size": 1372400,
+  "sha256": "1d79a93bc107fcaa878723830bd2d85408ed571888f92d8332da1d4884086d5f"
+}
