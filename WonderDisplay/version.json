@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "wonder-display",
   "hardware": "board-a-rev1",
-  "version": "0.3.2-board-a-gallery",
-  "build": 3,
+  "version": "0.3.3-board-a-gallery",
+  "build": 4,
   "url": "https://raw.githubusercontent.com/karloacha/WonderVet/main/WonderDisplay/firmware.bin",
-  "size": 1933872,
-  "sha256": "4c889c849045614d9b10d9ec21451ca5caf97b83b0598863912ec131ca9f0992"
+  "size": 1934016,
+  "sha256": "3d05769ae13f74321b82cd3968d00943ea25543fc83895adee307c1516d1efac"
 }
